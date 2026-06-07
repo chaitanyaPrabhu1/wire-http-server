@@ -1,0 +1,47 @@
+{
+  "name": "forge-http",
+  "version": "1.0.0",
+  "description": "A production-grade HTTP/1.1 server framework written from scratch on raw TCP sockets in TypeScript. No http module — the protocol is hand-implemented.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "npm run build && node dist/examples/full-app.js",
+    "example:rest": "npm run build && node dist/examples/rest-api.js",
+    "example:chat": "npm run build && node dist/examples/websocket-chat.js",
+    "example:files": "npm run build && node dist/examples/file-server.js",
+    "example:full": "npm run build && node dist/examples/full-app.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "bench": "npm run build && node dist/bench/throughput.js"
+  },
+  "keywords": [
+    "http",
+    "server",
+    "framework",
+    "tcp",
+    "from-scratch",
+    "websocket",
+    "http1.1",
+    "typescript",
+    "no-dependencies"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}

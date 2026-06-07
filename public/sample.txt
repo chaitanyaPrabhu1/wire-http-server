@@ -1,0 +1,10 @@
+forge-http sample file.
+This file exists so you can exercise HTTP Range requests against the static server.
+
+Try:
+  curl -i -r 0-49 http://localhost:3002/sample.txt   # 206 Partial Content, first 50 bytes
+  curl -i -r -20 http://localhost:3002/sample.txt    # last 20 bytes
+  curl -i -H 'If-None-Match: "..."' ...               # 304 Not Modified
+
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs.
+Sphinx of black quartz, judge my vow. How vexingly quick daft zebras jump!

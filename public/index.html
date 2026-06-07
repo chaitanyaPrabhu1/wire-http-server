@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>forge-http · static demo</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 44rem; margin: 4rem auto; padding: 0 1rem; color: #24292f; }
+      h1 { font-size: 2.5rem; margin-bottom: 0; }
+      code { background: #f6f8fa; padding: 0.15rem 0.4rem; border-radius: 4px; }
+      .card { border: 1px solid #e1e4e8; border-radius: 10px; padding: 1.25rem 1.5rem; margin-top: 1.5rem; }
+      a { color: #0a7; }
+    </style>
+  </head>
+  <body>
+    <h1>forge-http</h1>
+    <p>This page is served by the from-scratch static file middleware.</p>
+
+    <div class="card">
+      <h3>Try the features</h3>
+      <ul>
+        <li>Compression — this HTML is delivered <code>br</code>/<code>gzip</code> encoded.</li>
+        <li>Caching — reload and watch for a <code>304 Not Modified</code> (conditional GET).</li>
+        <li>Range requests — <code>curl -r 0-99 localhost:3002/sample.txt</code> returns <code>206</code>.</li>
+      </ul>
+    </div>
+
+    <p style="margin-top:2rem;color:#6a737d">
+      Built on raw TCP sockets · no <code>http</code> module · no dependencies
+    </p>
+  </body>
+</html>
